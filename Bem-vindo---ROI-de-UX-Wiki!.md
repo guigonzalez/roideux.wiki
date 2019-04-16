@@ -6,7 +6,7 @@ Quando começamos a trabalhar com arquitetura de informação e usabilidade, a n
 [A questão é simples: UX vale o investimento?](https://brasil.uxdesign.cc/roi-de-ux-ad993bf5346f)
 
 
-### Produtividade Aumentada
+### > Produtividade Aumentada
 
 Para aplicações com muito uso, reduzir 3 segundos em uma tela pode significar muito nos retornos. Calcule como um aumento na eficiência do usuário afeta o ROI para usabilidade.
 
@@ -14,7 +14,7 @@ Para aplicações com muito uso, reduzir 3 segundos em uma tela pode significar 
 
 
 
-### Redução de ligações no suporte
+### > Redução de ligações no suporte
 
 Se os clientes podem localizar informações com facilidade em seu site e precisam menos de ajuda do suporte, reduzindo os custos e melhorando o ROI.
 
@@ -22,7 +22,7 @@ Se os clientes podem localizar informações com facilidade em seu site e precis
 
 
 
-### Aumento da taxa de conversão
+### > Aumento da taxa de conversão
 
 Para sites de e-commerce, calcule como um aumento na taxa de visitantes que se convertem em compradores pode melhorar o ROI.
 
@@ -30,7 +30,7 @@ Para sites de e-commerce, calcule como um aumento na taxa de visitantes que se c
 
 
 
-### Custos reduzidos no treinamento formal
+### > Custos reduzidos no treinamento formal
 
 As melhorias de usabilidade em seu site ou aplicativo podem reduzir a necessidade de treinamento e aumentar o ROI, se utilizando de aplicações mais fáceis de se aprender a usar.
 
@@ -38,7 +38,7 @@ As melhorias de usabilidade em seu site ou aplicativo podem reduzir a necessidad
 
 
 
-### Diminuição da taxa de abandono
+### > Diminuição da taxa de abandono
 
 Diminuir as taxas de entrega durante o processo de compra em sites de e-commerce podem aumentar o ROI com o aumento de vendas e diminuição de abandonos de carrinhos.
 
@@ -46,8 +46,17 @@ Diminuir as taxas de entrega durante o processo de compra em sites de e-commerce
 
 
 
-### Curva de aprendizado reduzida
+### > Curva de aprendizado reduzida
 
 Todo site ou aplicativo possui uma curva inicial de aprendizado. Reduzir esse tempo inicial para aprender a usar e tornar a experiência mais agradavel, aumenta o ROI diretamente.
 
 [LEIA MAIS](http://roideux.com/aprendizado.html)
+
+
+
+### > Edição e Autoria
+
+AUTOR/EDIÇÃO: Guilherme Gonzalez
+CONTRIBUIÇÃO: Alan Fernandes
+
+Todos os direitos autorais reservados - 2019
