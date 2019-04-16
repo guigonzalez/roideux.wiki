@@ -56,6 +56,7 @@ Todo site ou aplicativo possui uma curva inicial de aprendizado. Reduzir esse te
 ### > Edição e Autoria
 
 AUTOR/EDIÇÃO: Guilherme Gonzalez
+
 CONTRIBUIÇÃO: Alan Fernandes
 
 Todos os direitos autorais reservados - 2019
