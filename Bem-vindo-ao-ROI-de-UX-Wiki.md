@@ -59,4 +59,4 @@ AUTOR/EDIÇÃO: Guilherme Gonzalez
 
 CONTRIBUIÇÃO: Alan Fernandes
 
-Todos os direitos autorais reservados - 2019
+2019 - Todos os direitos autorais reservados 
