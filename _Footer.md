@@ -1,1 +1,0 @@
-2019 - Todos os direitos autorais reservados ao ROI de UX.
