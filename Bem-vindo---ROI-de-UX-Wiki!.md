@@ -18,8 +18,7 @@ Para aplicações com muito uso, reduzir 3 segundos em uma tela pode significar 
 
 Se os clientes podem localizar informações com facilidade em seu site e precisam menos de ajuda do suporte, reduzindo os custos e melhorando o ROI.
 
-[LEIA MAIS](LEIA MAIS)
-
+[LEIA MAIS](http://roideux.com/helpdesk.html)
 
 
 ### > Aumento da taxa de conversão
