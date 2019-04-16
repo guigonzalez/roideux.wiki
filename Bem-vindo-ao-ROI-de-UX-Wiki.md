@@ -6,7 +6,7 @@ Quando começamos a trabalhar com arquitetura de informação e usabilidade, a n
 [A questão é simples: UX vale o investimento?](https://brasil.uxdesign.cc/roi-de-ux-ad993bf5346f)
 
 
-### > Produtividade Aumentada
+### > Produtividade aumentada
 
 Para aplicações com muito uso, reduzir 3 segundos em uma tela pode significar muito nos retornos. Calcule como um aumento na eficiência do usuário afeta o ROI para usabilidade.
 
